@@ -2,8 +2,8 @@ name: Aggiorna Classifica Tuttocampo
 
 on:
   schedule:
-    - cron: '0 7 * * 1' # Ogni lunedì alle 8:00/9:00 ora italiana
-  workflow_dispatch:    # Permette anche l'avvio manuale con un clic
+    - cron: '0 7 * * 1'
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -17,7 +17,7 @@ jobs:
         with:
           python-version: '3.11'
       - run: |
-          pip install playwright
+          pip install playwright playwright-stealth
           playwright install chromium
       - run: python aggiorna.py
       - run: |
