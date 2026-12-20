@@ -1,14 +1,5 @@
 [
   {
-    "data": "DOM. 6 DICEMBRE",
-    "celle": [
-      "14:30",
-      "Cantù San Paolo  1",
-      "0  Altabrianza Tavernerio",
-      "INFO"
-    ]
-  },
-  {
     "data": "DOM. 13 DICEMBRE",
     "celle": [
       "15:30",
@@ -20,8 +11,17 @@
   {
     "data": "DOM. 20 DICEMBRE",
     "celle": [
-      "14:30",
-      "Casati Calcio Arcore  -",
+      "15:00",
+      "Casati Calcio Arcore  1",
+      "0  Altabrianza Tavernerio",
+      "INFO"
+    ]
+  },
+  {
+    "data": "DOM. 10 GENNAIO",
+    "celle": [
+      "15:30",
+      "Lesmo  -",
       "-  Altabrianza Tavernerio",
       "INFO"
     ]
